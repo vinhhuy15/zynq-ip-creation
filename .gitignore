@@ -1,61 +1,54 @@
-# Ignore build output directory
-/build
-/export
-
-# Ignore object files and dependent files
-.o
-.d
-
-#Ignore logs folder and log files
-/logs
-.log
-
-#Ignore lock files
-.lock
-
-.bin
-.pdi
-.vitisWorkspace.json
-
-_ide/logs
-_ide/.wsdata
-
-# Ignore local document QA/render artifacts
-_analysis/
-
-# Ignore temporary Office lock files
-~$*
-
-# Ignore Vivado/Vitis generated cache/build artifacts
+# Vivado generated files (rebuilt from .xpr + .srcs)
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
 *.jou
 *.log
 *.str
 *.wdb
 *.pb
-.Xil/
+*.backup.*
+
+# Vitis workspace, platform and build output (rebuilt from the .xsa)
 _ide/
-**/.Xil/
-**/.cache/
-**/.db/
-**/.metadata/
-**/.autopilot/
-**/*.cache/
-**/*.gen/
-**/*.hw/
-**/*.ip_user_files/
-**/*.runs/
-**/*.sim/
-**/Debug/
-**/Release/
-**/build/
-**/logs/
-**/slprj/
-**/xsim.dir/
-hls_nco/nco/hls/.debug/
+.rigel_lopper/
+.vitisWorkspace.json
+platform_hw/
+*_platform/
+build/
+export/
+logs/
+compile_commands.json
+.clangd
+*.o
+*.d
+*.elf
+*.bin
+*.pdi
+*.bit
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Vitis HLS / HDL Coder output
+.autopilot/
+hls_nco/nco/hls/syn/verilog/
+hls_nco/nco/hls/syn/vhdl/
+hls_nco/nco/hls/impl/verilog/
+hls_nco/nco/hls/impl/vhdl/
 hls_nco/nco/hls/csim/
 hls_nco/nco/hls/sim/
+hdl_coder_lms/hdl_prj/hdlsrc/
+hdl_coder_lms/slprj/
+*.slxc
+*.slx.r20*
+*.mat
 
-# Ignore generated platform/cache folders that are not needed for source submission
-led_controller/.rigel_lopper/
-led_controller/led_controller_platform/
-hdl_coder_lms/*.slxc
+# Office temp files
+~$*
